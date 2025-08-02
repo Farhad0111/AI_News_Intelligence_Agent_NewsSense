@@ -155,10 +155,10 @@ Each agent inherits from `BaseAgent` and implements:
 ### Environment Variables (.env)
 ```bash
 # API Keys
-newsAPI=5a5bbe17dbcc45b5b5d058de74c29ec0
-logfire_token=pylf_v1_eu_P3HtzGXBYsprvYJ86nWfkdzw5MnR25ZmKty8B2zwdkxN
-GitHub_Api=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
-Tavily_API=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
+newsAPI=
+logfire_token=
+GitHub_Api=
+Tavily_API=
 model=gpt-4
 OPENAI_API_KEY=your_openai_api_key_here
 ```
